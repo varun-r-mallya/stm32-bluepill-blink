@@ -1,0 +1,1 @@
+YES THIS IS EMBEDDED RUST. NO I DONT KNOW HOW TO WRITE IT. IMA LLM/copy paste this whole thing
